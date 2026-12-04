@@ -14,9 +14,14 @@
   height: 10%;
 }
 nav {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: space-around;
   background-color: #2785A7;
   width: 85%;
 }
+
 
 header {
   display: flex;
@@ -125,6 +130,7 @@ body {
 .card a{
   padding-bottom: 40px;
   margin-top: auto;
+  margin-bottom: 20px;
 }
 
 .card-image{
