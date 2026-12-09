@@ -37,6 +37,11 @@ nav a {
   color: #ffffff;
 }
 
+nav a:hover {
+  background-color: #32B8B0;
+  color: #133C4D;
+}
+
 .active{
   background-color: #32B8B0;
   color: #133C4D;
@@ -195,3 +200,49 @@ body {
   justify-content: space-around;
   align-content: space-evenly;
   }
+
+  .gothenburgmain{
+    display: grid;
+
+    grid-template-areas:
+    "asg1 secg1 secg1"
+    "asg1 secg2 secg2";
+
+    grid-template-columns: 25% 30% 30%;
+    grid-template-rows: 35% 35%;
+    height: 80vh;
+    width: 100%;
+    padding: 5%;
+    justify-content: space-around;
+    align-content: space-evenly;
+  }
+  
+  .asg1 {
+    grid-area: asg1;
+    height: 100%;
+    background-color: #ffffff;
+    color: #133C4D;
+    border-radius: 10px;
+    border: 2px solid #D3E6EE
+    }
+
+  .secg1 {
+    grid-area: secg1;
+    height: 100%;
+    background-color: #ffffff;
+    color: #133C4D;
+    border-radius: 10px;
+    border: 2px solid #D3E6EE
+
+    }
+
+    .secg2 {
+    grid-area: secg2;
+    height: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    color: #133C4D;
+    border-radius: 10px;
+    border: 2px solid #D3E6EE
+    
+    }
