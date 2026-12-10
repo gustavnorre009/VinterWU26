@@ -212,7 +212,7 @@ body {
     grid-template-rows: 35% 35%;
     height: 80vh;
     width: 100%;
-    padding: 5%;
+    /* padding: 5%; */
     justify-content: space-around;
     align-content: space-evenly;
   }
@@ -223,7 +223,14 @@ body {
     background-color: #ffffff;
     color: #133C4D;
     border-radius: 10px;
-    border: 2px solid #D3E6EE
+    border: 2px solid #D3E6EE;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+    
     }
 
   .secg1 {
@@ -244,5 +251,24 @@ body {
     color: #133C4D;
     border-radius: 10px;
     border: 2px solid #D3E6EE
-    
     }
+
+
+    .h2g{
+      margin: 20px 0px 0px 0px;
+      height: 10%;
+      align-self: center;
+    }
+
+    .pg{
+      margin: 0px 20px 0px 20px;
+      height: 30%;
+    }
+
+    .imgg1{
+      margin: 20px;
+      height: 30%;
+      border-radius: 0px 0px 10px 10px
+    }
+
+    
